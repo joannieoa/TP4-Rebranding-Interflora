@@ -1,0 +1,111 @@
+/* ----------- PAGE SOUTIEN ---------- */
+
+.contact__title {
+    font-family: 'soustitre';
+    color: var(--green-color);
+    font-size: 25px;
+    margin: 45px;
+}
+
+.politiques__title, .informations__title {
+    font-family: 'soustitre';
+    color: var(--pink-color);
+    font-size: 25px;
+    padding-top: 7px;
+    margin: 45px;
+    margin-top: 0;
+}
+
+.contact__text, .politiques__question, 
+.informations__question {
+    font-family: 'texte';
+    color: var(--green-color);
+    font-size: 20px;
+    margin: 45px;
+    cursor: pointer;
+}
+
+.politiques__header, .informations__header {
+    background-color: var(--green-color);
+    height: 45px;
+}
+
+.politiques__reponse, .informations__reponse {
+    font-family: 'texte';
+    font-size: 20px;
+    margin: 45px;
+    padding: 10px;
+    color: var(--green-color);
+    border-left: 3px solid var(--green-color);
+}
+
+.contact__formulaire {
+    background-color: var(--green-color);
+    padding: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulaire__titre {
+    font-family: 'soustitre';
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--pink-color);
+}
+
+.formulaire {
+    border: 1px solid var(--pink-color);
+    padding: 30px;
+    width: 750px;
+}
+
+.formulaire__champ {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.formulaire__champ label {
+    font-family: 'texte';
+    color: var(--pink-color);
+    font-size: 20px;
+}
+
+.formulaire__champ input {
+    width: 574px;
+    height: 45px;
+    border: 1px solid var(--green-color);
+    font-family: 'texte';
+    font-size: 20px;
+}
+
+.formulaire__button {
+    display: block;
+    width: 175px;
+    height: 40px;
+    background-color: var(--yellow-color);
+    color: var(--green-color);
+    font-family: 'soustitre';
+    font-size: 25px;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.formulaire__button:hover {
+    background-color: var(--pink-color);
+}
+
+#sujet {
+    width: 574px;
+    height: 100px;
+    resize: vertical;
+    font-size: 20px;
+    font-family: 'texte';
+}
+
+label[for="sujet"] {
+    align-self: flex-start;
+}

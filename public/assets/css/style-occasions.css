@@ -1,0 +1,105 @@
+/* ----------- PAGE OCCASIONS ---------- */
+
+.page__occasion {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20%;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.occasion__title {
+    font-family: 'titre';
+    color: var(--green-color);
+    font-size: 30px;
+}
+
+.cote__gauche {
+    font-family: 'texte';
+    color: var(--green-color);
+    font-size: 20px;
+}
+
+.category__title {
+    font-weight: bold;
+    padding: 10px;
+}
+
+.category a {
+    text-decoration: none;
+    color: var(--green-color);
+    gap: 10px;
+    padding: 10px;
+}
+
+.category > a:hover {
+    color: var(--green-color);
+    font-weight: bold;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    margin-top: 80px;
+    border: 1px solid var(--green-color);
+}
+
+.cote__droit {
+    font-family: 'texte';
+    color: var(--green-color);
+    font-size: 20px;
+}
+
+.remerciement, .amour, .populaires > p {
+    text-align: center;
+    font-family: 'soustitre';
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.remerciement img,
+.amour img {
+    width: 118px;
+    height: 148px;
+    margin: 55px 31px;
+}
+
+.remerciement__button, .amour__button {
+    display: block;
+    margin: 0 auto;
+    background-color: var(--yellow-color);
+    font-family: 'texte';
+    font-size: 20px;
+    color: var(--green-color);
+    width: 175px;
+    height: 40px;
+    border: 0;
+    cursor: pointer;
+}
+
+.valentin__button, .mere__button, .anniv__button {
+    margin-top: 50px;
+    margin-right: 10px;
+    background-color: var(--yellow-color);
+    font-family: 'texte';
+    font-size: 20px;
+    color: var(--green-color);
+    width: 175px;
+    height: 40px;
+    border: 0;
+    cursor: pointer;
+}
+
+.valentin__button:hover, .mere__button:hover, .anniv__button:hover,
+.remerciement__button:hover, .amour__button:hover {
+    background-color: var(--pink-color);
+}
+
+.ligne__occasions {
+    border: 1px solid black;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
